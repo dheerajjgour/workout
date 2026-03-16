@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f6f9fc, #eef2f7);
+}
+
+/* scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff2625;
+  border-radius: 10px;
+}
+
+/* navbar */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.7);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* hero */
+
+.hero-banner-img {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 600px;
+  opacity: 0.9;
+}
+
+/* exercise cards */
+
+.exercise-card {
+  width: 320px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: white;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.exercise-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+}
+
+.exercise-card img {
+  width: 100%;
+  object-fit: cover;
+}
+
+/* body part card */
+
+.bodyPart-card {
+  border-radius: 20px;
+  padding: 30px;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.bodyPart-card:hover {
+  transform: scale(1.08);
+}
+
+/* videos */
+
+.exercise-video {
+  width: 340px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: white;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.exercise-video img {
+  width: 100%;
+}
+
+/* search */
+
+.search-btn {
+  border-radius: 30px !important;
+}
+
+.search-btn:hover {
+  background: black !important;
+}
+
+/* responsive */
+
+@media (max-width: 900px) {
+  .hero-banner-img {
+    display: none;
+  }
+
+  .exercise-card {
+    width: 100%;
+  }
+}
+@media (min-width: 1200px) {
+    .css-1bfz5mc {
+        margin-top: 0px !important;
+    }
+}
